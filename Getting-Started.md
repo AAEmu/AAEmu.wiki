@@ -40,7 +40,7 @@ Login: test, Password: test
 {
   "Id": 1,
   "Network": {
-    "Host": "127.0.0.1",
+    "Host": "*",
     "Port": 1239
   },
   "StreamNetwork": {
