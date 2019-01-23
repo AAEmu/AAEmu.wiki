@@ -16,21 +16,22 @@ Login: test, Password: test
 6. Set Config AAEmu.Login, copy AAEmu.Login/ExampleConfig.json to AAEmu.Login/Config.json
 ```json
 {
+  "SecretKey": "test",
   "InternalNetwork": {
-      "Host": "127.0.0.1",
-      "Port": 1234
+    "Host": "127.0.0.1",
+    "Port": 1234
   },
   "Network": {
-      "Host": "*",
-      "Port": 1237
+    "Host": "*",
+    "Port": 1237
   },
   "Connections": {
-      "MySQLProvider": {
-        "Host": "localhost",
-        "Port": "3306",
-        "User": "root",
-        "Password": "",
-        "Database": "aaemu_login"
+    "MySQLProvider": {
+      "Host": "localhost",
+      "Port": "3306",
+      "User": "root",
+      "Password": "",
+      "Database": "aaemu_login"
     }
   }
 }
@@ -40,12 +41,13 @@ Login: test, Password: test
 {
   "Id": 1,
   "AdditionalesId": [],
+  "SecretKey": "test",
   "Network": {
-    "Host": "127.0.0.1",
+    "Host": "*",
     "Port": 1239
   },
   "StreamNetwork": {
-    "Host": "127.0.0.1",
+    "Host": "*",
     "Port": 1250
   },
   "LoginNetwork": {
@@ -58,7 +60,7 @@ Login: test, Password: test
       "Port": "3306",
       "User": "root",
       "Password": "",
-      "Database": "aaemu"
+      "Database": "aaemu_game"
     }
   },
   "CharacterNameRegex": "^[a-zA-Z0-9а-яА-Я]{1,18}$",
