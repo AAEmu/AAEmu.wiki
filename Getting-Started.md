@@ -8,11 +8,11 @@ __*First be sure you have [MySQL 8](https://www.mysql.com/downloads/ "MySQL 8") 
 INSERT INTO `game_servers` (`id`, `name`, `host`, `port`, `hidden`) VALUES ('1', 'AAEmu.Game', '127.0.0.1', '1239', '1');
 ```
 4.1 If u have test account:
-Login: test
-Password: test
 ```sql
 INSERT INTO `users` (`id`, `username`, `password`, `email`, `last_login`, `last_ip`, `created_at`, `updated_at`) VALUES (NULL, 'test', 'n4bQgYhMfWWaL+qgxVrQFaO/TxsrC4Is0V1sFbDwCgg=', '', '0', '', '0', '0');
 ```
+Login: test
+Password: test
 5. Set Config AAEmu.Login, copy AAEmu.Login/ExampleConfig.json to AAEmu.Login/Config.json
 ```json
 {
