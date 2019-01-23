@@ -1,7 +1,7 @@
 __*First be sure you download and install [MySQL 8](https://www.mysql.com/downloads/ "MySQL 8") and [.Net Core 2.2](https://dotnet.microsoft.com/download ".Net Core 2.2")*__
 
 1. Download AAEmu from [release](https://github.com/atel0/AAEmu/releases) or compile project.
-2. Create 2 database at mysql: aaemu_login, aaemu_game
+2. Create 2 databasse at mysql and name them "aaemu_login" & "aaemu_game".
 3. Import to db: aaemu_login -> [aaemu_login.sql](https://github.com/atel0/AAEmu/blob/master/SQL/aaemu_login.sql), aaemu_game-> [aaemu_game.sql](https://github.com/atel0/AAEmu/blob/master/SQL/aaemu_game.sql)
 4. Add game server to aaemu_login database:
 ```sql
