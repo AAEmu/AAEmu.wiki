@@ -39,12 +39,13 @@ Login: test, Password: test
 ```json
 {
   "Id": 1,
+  "AdditionalesId": [],
   "Network": {
-    "Host": "*",
+    "Host": "127.0.0.1",
     "Port": 1239
   },
   "StreamNetwork": {
-    "Host": "*",
+    "Host": "127.0.0.1",
     "Port": 1250
   },
   "LoginNetwork": {
@@ -57,7 +58,7 @@ Login: test, Password: test
       "Port": "3306",
       "User": "root",
       "Password": "",
-      "Database": "aaemu_game"
+      "Database": "aaemu"
     }
   },
   "CharacterNameRegex": "^[a-zA-Z0-9а-яА-Я]{1,18}$",
