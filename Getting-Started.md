@@ -7,7 +7,7 @@ __*First be sure you have [MySQL 8](https://www.mysql.com/downloads/ "MySQL 8") 
 ```sql
 INSERT INTO `game_servers` (`id`, `name`, `host`, `port`, `hidden`) VALUES ('1', 'AAEmu.Game', '127.0.0.1', '1239', '1');
 ```
-5. Set Config AAEmu.Login at AAEmu.Login/Config.json
+5. Set Config AAEmu.Login, copy AAEmu.Login/ExampleConfig.json to AAEmu.Login/Config.json
 ```json
 {
   "InternalNetwork": {
@@ -29,7 +29,7 @@ INSERT INTO `game_servers` (`id`, `name`, `host`, `port`, `hidden`) VALUES ('1',
   }
 }
 ```
-6. Set Config AAEmu.Game at AAEmu.Game/Config.json
+6. Set Config AAEmu.Game, copy AAEmu.Game/ExampleConfig.json to AAEmu.Game/Config.json
 ```json
 {
   "Id": 1,
