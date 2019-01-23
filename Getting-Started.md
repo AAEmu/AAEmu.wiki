@@ -3,3 +3,56 @@ __*First be sure you have [MySQL 8](https://www.mysql.com/downloads/ "MySQL 8") 
 1. Download AAEmu from [release](https://github.com/atel0/AAEmu/releases) or compile project.
 2. Create 2 database at mysql: aaemu_login, aaemu_game
 3. Import to db: aaemu_login -> [aaemu_login.sql](https://github.com/atel0/AAEmu/blob/master/SQL/aaemu_login.sql), aaemu_game-> [aaemu_game.sql](https://github.com/atel0/AAEmu/blob/master/SQL/aaemu_game.sql)
+4. Add game server to aaemu_login database:
+> INSERT INTO `game_servers` (`id`, `name`, `host`, `port`, `hidden`) VALUES ('1', 'AAEmu.Game', '127.0.0.1', '1239', '1');
+5. Set Config AAEmu.Login at AAEmu.Login/Config.json
+```json
+{
+  "InternalNetwork": {
+      "Host": "127.0.0.1",
+      "Port": 1234
+  },
+  "Network": {
+      "Host": "*",
+      "Port": 1237
+  },
+  "Connections": {
+      "MySQLProvider": {
+        "Host": "localhost",
+        "Port": "3306",
+        "User": "root",
+        "Password": "",
+        "Database": "aaemu_login"
+    }
+  }
+}
+```
+6. Set Config AAEmu.Game at AAEmu.Game/Config.json
+```json
+{
+  "Id": 1,
+  "Network": {
+    "Host": "127.0.0.1",
+    "Port": 1239
+  },
+  "StreamNetwork": {
+    "Host": "127.0.0.1",
+    "Port": 1250
+  },
+  "LoginNetwork": {
+    "Host": "127.0.0.1",
+    "Port": 1234
+  },
+  "Connections": {
+    "MySQLProvider": {
+      "Host": "localhost",
+      "Port": "3306",
+      "User": "root",
+      "Password": "",
+      "Database": "aaemu_game"
+    }
+  },
+  "CharacterNameRegex": "^[a-zA-Z0-9а-яА-Я]{1,18}$",
+  "MaxConcurencyThreadPool": 8
+}
+```
