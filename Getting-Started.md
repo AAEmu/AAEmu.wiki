@@ -44,7 +44,7 @@ Login: test, Password: test
     "Port": 1239
   },
   "StreamNetwork": {
-    "Host": "127.0.0.1",
+    "Host": "*",
     "Port": 1250
   },
   "LoginNetwork": {
