@@ -1,6 +1,27 @@
-# Sorcery
-This page lists the state of the sorcery class. It lists how every active and passive currently works.
+This page lists the state of classes. It lists how every active and passive currently works.
 
+# Archery
+TODO
+
+# Auramancy
+TODO
+
+# Battlerage
+TODO
+
+# Defense
+TODO
+
+# Occultism
+TODO
+
+# Shadowplay
+TODO
+
+# Songcraft
+TODO
+
+# Sorcery
 ## Active skills
 ### Fireball
 Projectile is not spawned.
@@ -24,6 +45,11 @@ Does damage, but bounces weirdly. Shows a cast bar every few seconds.
 Nothing happens. Cast bar is glitched after casting.
 ### Meteor
 Projectiles appears. Damage is dealt on the caster instead of where they targetted. Same for debuffs.
-
 ## Passive skills
 Need testing.
+
+# Vitalism
+TODO
+
+# Witchcraft
+TODO
