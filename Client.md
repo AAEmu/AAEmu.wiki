@@ -2,7 +2,7 @@
 
 **Launcher:** [MEGA](https://mega.nz/#!GR0W0CoS!_iM0bihez5jvKL0Omay7dvBCVQwClNXXo0CaT8hjnic)
 
-**Client v.1.2 (r208022):** [drive.google](https://drive.google.com/file/d/1dD62wl0a6JXwcnhBAF3BlKeQVrt-WfUn/view)
+**Client v.1.2 (r208022):** [MEGA](https://mega.nz/#F!f7RhFACL!GVbzO_qGslsDjNB6ivRyxQ) **or** [drive.google](https://drive.google.com/file/d/1fKbbETtHB0o0iG6YU1sV9ZZrmh_0tXjT/view)
 
 **Bin ([fix][1.2][tr]208022.zip):** [MEGA](https://mega.nz/#!qmQRHA4D!5A9TA2Ed0KsP4mJbS2m2fPqTKMsnpQk_Vv-bHUA6tD8)
 
