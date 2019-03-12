@@ -1,0 +1,1 @@
+- [Server](https://github.com/atel0/AAEmu/releases)
