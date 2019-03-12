@@ -1,6 +1,10 @@
+# For ArcheAge version 1.0
+
 **Client v.1.0 (r183093):** [MEGA](https://mega.nz/#!rJEXTITL!0L-_iRLGyYmmZQgwrux2IOJtmFhwm9yT2B7fqQQMUJ0) **or** [MAIL.RU](https://cloud.mail.ru/public/cdaf4fb889b9/Archeage_enotbox.com.rar)
 
 **Launcher:** [MEGA](https://mega.nz/#!GR0W0CoS!_iM0bihez5jvKL0Omay7dvBCVQwClNXXo0CaT8hjnic)
+
+# For ArcheAge version 1.2
 
 **Client v.1.2 (r208022):** [MEGA](https://mega.nz/#!6JpATSaB!ieLi3ohJ-gK6ZQ594z65IvPwQPBoJosxKCCjf0FhZfw) **or** [drive.google](https://drive.google.com/file/d/1SsEo_BOuFOZbt_EpQtf7keq6DKB0so7x/view?usp=sharing)
 
