@@ -7,7 +7,7 @@
 
 - **Bin ([fix][1.2][tr]208022.zip):** [MEGA](https://mega.nz/#!qmQRHA4D!5A9TA2Ed0KsP4mJbS2m2fPqTKMsnpQk_Vv-bHUA6tD8)
 
-- **Launcher:** [github](https://github.com/ZeromusXYZ/AAEmu-Launcher/releases)
+- **Launcher:** [github](https://github.com/ZeromusXYZ/AAEmu-Launcher/releases)  [wiki](https://github.com/ZeromusXYZ/AAEmu-Launcher/wiki)
 ## For AAEmu version 1.0
 
 - **Client v.1.0 (r183093):** [MEGA](https://mega.nz/#!rJEXTITL!0L-_iRLGyYmmZQgwrux2IOJtmFhwm9yT2B7fqQQMUJ0) **or** [MAIL.RU](https://cloud.mail.ru/public/cdaf4fb889b9/Archeage_enotbox.com.rar)
