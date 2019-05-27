@@ -1,17 +1,13 @@
 # [![AAEmu](https://boards.aaemu.pw/assets/files/2018-10-11/1539288486-150348-aaemu-blank-text.png)](https://boards.aaemu.pw/)
 
-- Q: What is AAEmu?
-- A: It's an open source server side emulator code to communicate with the ArcheAge 1.2 Client.
-
-Q: What can I do to help?
-
-A: If you're fluent in C#, contact @Broc and he can give you a basic rundown of how things work and get you started.
-
-A2: If you're just looking to help test we still need you! Just download the client & launcher found on the wiki and report bugs in #bug-report after becoming a Tester role using #role-request .
-
-
+- ## Q: What is AAEmu?
+- ## A: It's an open source server side emulator code to communicate with the ArcheAge 1.2 Client.
+***
+- Q: What can I do to help?
+- A: If you're fluent in C#, contact @Broc and he can give you a basic rundown of how things work and get you started.
+- A2: If you're just looking to help test we still need you! Just download the client & launcher found on the wiki and report bugs in #bug-report after becoming a Tester role using #role-request .
+***
 Q: How do I register for the test server?
-
 A: http://aaemu.info/
 
 
