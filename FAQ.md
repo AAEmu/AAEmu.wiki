@@ -1,42 +1,57 @@
 Q: What is AAEmu?
+
 A: It's an open source server side emulator code to communicate with the ArcheAge 1.2 Client.
 
 Q: What can I do to help?
+
 A: If you're fluent in C#, contact @Broc and he can give you a basic rundown of how things work and get you started.
+
 A2: If you're just looking to help test we still need you! Just download the client & launcher found on the wiki and report bugs in #bug-report after becoming a Tester role using #role-request .
 
 Q: How do I register for the test server?
+
 A: http://aaemu.info/
 
 Q: I have the launcher, but what IP do I need to use?
+
 A: The current test server IP will be visible to you once registered on http://aaemu.info/
 
 Q: My client crashes.
+
 A: Delete the ArcheAge folder entirely from your documents directory with the client closed, if it continues to crash please provide details including the crash log.
 
 Q: Where can I find the wiki?
+
 A: https://github.com/atel0/AAEmu/wiki
 
 Q: How do I make my own server?
+
 A: For local hosting of your own server, the guide can be found on the wiki. If you have any issues, please provide a detailed description and screenshots. We will improve the guide in future.
 
 Q: What client should I use to play/test?
+
 A: The wiki provides all of the files you need, but we personally recommend https://drive.google.com/file/d/1qkG_CrBdeqK8DVnSHAevW715MPMhBYcv/view?usp=sharing
 
 Q: Where can I find the launcher?
+
 A: https://github.com/ZeromusXYZ/AAEmu-Launcher/releases
  
 Q: How do I use the launcher?
+
 A: https://github.com/ZeromusXYZ/AAEmu-Launcher/wiki
 
 Q: How do I use commands in game to spawn things in/fly/teleport?
+
 A: Type /help in local chat. It'll bring up a list of commands and you can work from that.
 
 Q: My client is crashing after I changed my game to DirectX 9 (it worked the first time I started but doesn't anymore)?
+
 A: This is related to having played newer versions of ArcheAge and something conflicting when trying to launch the 1.2 version. Change your DX version back to 11 OR use Zero's newest launcher to generate a new config file automatically as seen here
 
 Q: Where can I find IDs for NPC/Mobs/Items/etc?
+
 A: http://archeagedatabase.net/ or by opening the included database file in your client.
 
 Q: I'm getting loot related tables missing from my server database, how do I get these?
+
 A: Replace your server database with this file, NOT the one from your client https://drive.google.com/file/d/1OQv_1QrkBJ02ttC4Vqj20p7C2uD57DCl/view?usp=sharing
