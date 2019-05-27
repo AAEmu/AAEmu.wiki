@@ -1,7 +1,7 @@
+# [![AAEmu](https://boards.aaemu.pw/assets/files/2018-10-11/1539288486-150348-aaemu-blank-text.png)](https://boards.aaemu.pw/)
+
 Q: What is AAEmu?
-
 A: It's an open source server side emulator code to communicate with the ArcheAge 1.2 Client.
-
 
 Q: What can I do to help?
 
