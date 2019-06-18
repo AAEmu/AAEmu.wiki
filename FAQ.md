@@ -59,6 +59,9 @@
 
 `console.log(hash);`
 ***
+- Q: What is the maximum grade for items when spawning them?
+- A: Mythic
+***
 - Q: What's up with 3.0.3.0?
 - A: We do not officially support 3.0.3.0 development at this time and are focusing on 1.2 for now. 3.0.3.0 is missing a fully decrypted database & packet encryption/decryption before we could ever consider converting the base over to that version. 
 ***
