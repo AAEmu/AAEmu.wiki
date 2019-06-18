@@ -59,3 +59,9 @@
 
 `console.log(hash);`
 ***
+- Q: What's up with 3.0.3.0?
+- A: We do not officially support 3.0.3.0 development at this time and are focusing on 1.2 for now. 3.0.3.0 is missing a fully decrypted database & packet encryption/decryption before we could ever consider converting the base over to that version. 
+***
+- Q: I need a specific client where can I find a directory of all clients?
+- A: https://mega.nz/#F!C3Q0WQjT!vRUethZLPiYSo2B4nE_etg
+***
