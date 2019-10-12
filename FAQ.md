@@ -68,3 +68,6 @@
 - Q: I need a specific client where can I find a directory of all clients?
 - A: https://mega.nz/#F!C3Q0WQjT!vRUethZLPiYSo2B4nE_etg
 ***
+- Q: Do you have a already pre-compiled version of the dev branch as of 10/12/2019?
+- A: This includes batch scripts to start the files as well, but you still need to follow the wiki in regards to setup (except the latest SQL file is included in your server source already so do not replace the server side one). This just gives you access to the latest source code for version 1.2 without needing visual studio (although the source code is included). https://mega.nz/#!Kw1G0K5L!hX4wZA420OkWwUzNZQuxwMQCpTki-i4RLL7SFSvf2fg
+***
