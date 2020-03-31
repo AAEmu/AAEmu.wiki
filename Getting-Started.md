@@ -1,5 +1,5 @@
 ![](https://boards.aaemu.pw/assets/files/2018-10-11/1539288486-150348-aaemu-blank-text.png)
-__*First be sure you download and install [MySQL 8](https://www.mysql.com/downloads/ "MySQL 8") and [.Net Core 2.2](https://dotnet.microsoft.com/download/dotnet-core/2.2".Net Core 2.2")*__
+__*First be sure you download and install [MySQL 8](https://www.mysql.com/downloads/ "MySQL 8") and [.Net Core 2.2](https://dotnet.microsoft.com/download/dotnet-core/2.2)*__
 
 1. Download AAEmu from [release](https://github.com/atel0/AAEmu/releases) or compile project.
 2. Create 2 databases with mysql and name them "aaemu_login" & "aaemu_game".
