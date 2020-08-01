@@ -3,7 +3,7 @@
 
 - **Full patched client v.1.2 (r208022):** [drive.google](https://drive.google.com/file/d/1qkG_CrBdeqK8DVnSHAevW715MPMhBYcv/view)
 
-- **Client v.1.2 (r208022):** [MEGA](https://mega.nz/#!6JpATSaB!ieLi3ohJ-gK6ZQ594z65IvPwQPBoJosxKCCjf0FhZfw) **or** [drive.google](https://drive.google.com/file/d/1SsEo_BOuFOZbt_EpQtf7keq6DKB0so7x/view?usp=sharing)
+- **Client v.1.2 (r208022):** [MEGA](https://mega.nz/#!6JpATSaB!ieLi3ohJ-gK6ZQ594z65IvPwQPBoJosxKCCjf0FhZfw)
 
 - **Bin ([fix][1.2][tr]208022.zip):** [MEGA](https://mega.nz/#!qmQRHA4D!5A9TA2Ed0KsP4mJbS2m2fPqTKMsnpQk_Vv-bHUA6tD8)
 
