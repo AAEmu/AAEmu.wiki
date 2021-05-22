@@ -7,12 +7,6 @@
 - A: If you're fluent in C#, contact @Broc and he can give you a basic rundown of how things work and get you started.
 - A2: If you're just looking to help test we still need you! Just download the client & launcher found on the wiki and report bugs in #bug-report after becoming a Tester role using #role-request .
 ***
-- Q: How do I register for the test server?
-- A: http://aaemu.info/
-***
-- Q: I have the launcher, but what IP do I need to use?
-- A: The current test server IP will be visible to you once registered on http://aaemu.info/
-***
 - Q: My client crashes.
 - A: Delete the ArcheAge folder entirely from your documents directory with the client closed, if it continues to crash please provide details including the crash log.
 ***
