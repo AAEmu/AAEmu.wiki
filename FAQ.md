@@ -17,7 +17,7 @@
 - A: For local hosting of your own server, the guide can be found on the wiki. If you have any issues, please provide a detailed description and screenshots. We will improve the guide in future.
 ***
 - Q: What client should I use to play/test?
-- A: The wiki provides all of the files you need, but we personally recommend https://drive.google.com/file/d/1qkG_CrBdeqK8DVnSHAevW715MPMhBYcv/view?usp=sharing
+- A: The wiki provides all of the files you need, but we personally recommend https://mega.nz/file/a2wDyJIQ#z3F0G44w9OFA8DstVb8czPZeoSU4vNeLfGWs3xdABQ0
 ***
 - Q: Where can I find the launcher?
 - A: https://github.com/ZeromusXYZ/AAEmu-Launcher/releases
