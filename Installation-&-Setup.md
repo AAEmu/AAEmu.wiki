@@ -15,8 +15,11 @@ Make sure you checked our [Understanding AAEmu Components](https://github.com/AA
     Download [.NET 6 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) and follow all the default wizard setup instructions to install the SDK, this is required to build and run the project.
 
 1. Download - AAEmu Repository
-   Goto [AAEmu Repository](https://github.com/AAEmu/AAEmu) and download the repository.
-   Strongly recommended to use the `develop` branch (stable).
+   
+   Go to [AAEmu Repository](https://github.com/AAEmu/AAEmu) and download the repository.
+   
+   We strongly recommend to use the `develop` branch (stable).
+   
    You can download the repository as a `zip` file or `clone` it using git.
 
    ![image](https://github.com/AAEmu/AAEmu/assets/19890735/d8c2b092-ea7f-4c53-b1fa-9ad1033d241d)
@@ -50,9 +53,11 @@ Make sure you checked our [Understanding AAEmu Components](https://github.com/AA
    ![image](https://github.com/AAEmu/AAEmu/assets/19890735/7529c094-8aa2-4d81-98f1-4f6280fea5ab)
 
 1. After you have made both schemas, select the **aaemu_login** schema by double clicking it.
+   
    You should see it become **bold** (Like the aaemu_game schema is the picture above) to indicate that it is selected.
 
 1. Go to the location where you downloaded from the repository and enter into the `SQL` folder
+   
    ![image](https://github.com/AAEmu/AAEmu/assets/19890735/d9a79210-e391-4e20-8514-910a5107597f)
 
 1. Drag **aaemu_login.sql** file into your MySQL workbench
@@ -87,6 +92,7 @@ Make sure you checked our [Understanding AAEmu Components](https://github.com/AA
     ```
 
 1. The second will create a login for you to use with the username and password as `test`.
+   
    Enter the following command into the tab and execute it.
 
     ```sql
@@ -230,6 +236,7 @@ Start the servers in the following order:
 #### Playing the game
 
 1. Open the Launcher and configure your username and password
+   
    By default you should use `test` on both.
    
    **You can change this if needed in the MySQL aaemu_login.users table**
