@@ -2,6 +2,10 @@
 
 Make sure you checked our [Understanding AAEmu Components](https://github.com/AAEmu/AAEmu/wiki/Components) page to get a better understanding on each of the components you are going to use and install towards this guide.
 
+## Getting Started
+
+This guide will help you get started with the AAEmu project both as an experienced developer or as an enthusiast player wanting to spin up your own private server to play with friends.
+
 ## Preparing your environment
 
 ### Downloads needed
