@@ -14,7 +14,7 @@ This guide will help you get started with the AAEmu project both as an experienc
 
     Download [MySQL 8.0.12 Installer](https://downloads.mysql.com/archives/get/p/25/file/mysql-installer-community-8.0.12.0.msi) and follow all the default wizard setup instructions to install your mysql server
 
-1. Install .NET 6 SDK.
+1. Install .NET SDK.
 
     Download [.NET 8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) and follow all the default wizard setup instructions to install the SDK, this is required to build and run the project.
 
