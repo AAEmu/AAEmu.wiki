@@ -75,19 +75,11 @@ This guide will help you get started with the AAEmu project both as an experienc
 
 1. Select **aaemu_game** schema and repeat the process for **aaemu_game.sql** file.
 
-1. Unsure you are still in the **aaemu_game** schema and enter into the `SQL/updates` folder
-
-1. Drag and execute the each file in order starting from the oldest date to the newest.
-
-   ![image](https://github.com/AAEmu/AAEmu/assets/19890735/0d2c3c04-8cd7-4bd8-b36d-26a712d3ebd3)
-
-   This is needed to ensure the database state is up to date with the latest changes.
-
 1. After you have generated your tables in this way, select the **aaemu_login** schema and open an sql tab if one isn’t already open using this icon.
    
    ![image](https://github.com/AAEmu/AAEmu/assets/19890735/67c15d05-bc7f-4363-80b9-c43401bf4a6c)
 
-1. This first command will add a game server into the database, named AAemu.Game,running on your local IP on port 1239
+1. This first command will add a game server into the database, named AAEmu.Game, running on your local IP on port 1239
 
     Enter the following command into the tab and execute it.
 
@@ -172,11 +164,12 @@ This guide will help you get started with the AAEmu project both as an experienc
             "Sources": [
                 "ClientData",
                 "ClientData/game_pak",
-                "C:/path/to/your/archeage/client/game_pak",
+                "C:/path/to/your/archeage/client/game_pak"
             ]
         }
     }
     ```
+    Note the path here uses forward slashes, and the last entry does not require a comma at the end.
 
 #### Login Server Configuration
 
