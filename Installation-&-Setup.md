@@ -87,7 +87,8 @@ This guide will help you get started with the AAEmu project both as an experienc
     INSERT INTO `game_servers` (`id`, `name`, `host`, `port`, `hidden`) VALUES ('1', 'AAEmu.Game', '127.0.0.1', '1239', '0');
     ```
 
-1. The second will create a login for you to use with the username and password as `test`.
+1. _(optional)_ The second will create a login for you to use with the username and password as `test`.
+   By default we have auto-create accounts enabled, so this step is only needed if you want to disable it.
    
    Enter the following command into the tab and execute it.
 
@@ -123,7 +124,7 @@ This guide will help you get started with the AAEmu project both as an experienc
         "AdditionalesId": [],
         "SecretKey": "test",
         "Network": {
-            "Host": "127.0.0.1",
+            "Host": "*",
             "Port": 1239,
             "NumConnections": 10
         },
@@ -134,6 +135,10 @@ This guide will help you get started with the AAEmu project both as an experienc
         "LoginNetwork": {
             "Host": "127.0.0.1",
             "Port": "1234"
+        },
+        "WebApiNetwork": {
+            "Host": "*",
+            "Port": 1280
         },
         "Connections": {
             "MySQLProvider": {
@@ -146,7 +151,7 @@ This guide will help you get started with the AAEmu project both as an experienc
         },
         "CharacterNameRegex": "^[a-zA-Z0-9а-яА-Я]{1,18}$",
         "MaxConcurencyThreadPool": 8,
-        "HeightMapsEnable": false
+        "HeightMapsEnable": true
     }
     ```
 
@@ -190,7 +195,7 @@ This guide will help you get started with the AAEmu project both as an experienc
             "Port": 1234
         },
         "Network": {
-            "Host": "127.0.0.1",
+            "Host": "*",
             "Port": 1237,
             "NumConnections": 10
         },
@@ -234,12 +239,14 @@ Start the servers in the following order:
 
 1. Open the Launcher and configure your username and password
    
-   By default you should use `test` on both.
+   If you installed the optional SQL command earlier, you can use `test` on both the username and password here.
+
+   Otherwise if auto-create is enabled (default), you can use your own username and password you want. Just make sure your username is not too long (32 characters maximum). **For your own safety** do not use the same password that you use on any other (online) account as this password will be stored in plain text during authentication.
    
-   **You can change this if needed in the MySQL aaemu_login.users table**
+   **You can also change or add login information in the MySQL `aaemu_login.users` table if you want auto-account-creation to be disabled**
    
    ![image](https://github.com/AAEmu/AAEmu/assets/19890735/d3ab9caf-6452-4e2d-8b7b-297519485788)
 
-1. Click in the `Play` button and you should see the Archeage Client starting.
+1. Click in the `Play` button and you should see the ArcheAge Client starting.
 
 __Happy playing! 🥳🥳🥳__
