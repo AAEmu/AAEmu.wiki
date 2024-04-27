@@ -72,3 +72,13 @@ As of writing, below is the current example for the game server with added comme
     "HeightMapsEnable": true                            // When true loads heightmap data from the client game_pak, can be set to false if there is no testing done on skills or AI to speed up server boot. Recommended to always be on
 }
 ```
+
+## The ``aaemu_login.game_servers`` table in MySQL
+
+![image](https://github.com/AAEmu/AAEmu/assets/8280756/31a4373c-30bf-44fb-85bd-0dd08b979ae9)
+The table has the following fields
+- **ID**, this is the game server ID as defined in it's ``config.json`` file
+- **Name**, the name displayed in the game client's server listing
+- **Host**, IP address or host name of the game server. If not a IP address, the login server will try to resolve it to a IP and send that to the game clients that are connecting
+- **Port**, port that the game client needs to use to connect to the game server
+- **Hidden**, is this server hidden from the list
