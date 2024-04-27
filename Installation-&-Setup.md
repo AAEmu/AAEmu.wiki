@@ -114,7 +114,7 @@ This guide will help you get started with the AAEmu project both as an experienc
 
 1. Find the `exampleconfig.json` file, rename it to `Config.json` and update its contents
 
-    Change the values to fit your system.
+    Change the values to fit your system. You can find details on this [here](https://github.com/AAEmu/AAEmu/wiki/Working-with-the-Config.json-files-and-server-listings#game-server-configjson)
 
     The file contents show look similar to the below. **Change the user and password info to what you setup in your MySQL installation.**
 
@@ -182,7 +182,7 @@ This guide will help you get started with the AAEmu project both as an experienc
 
 1. Find the `exampleconfig.json` file, rename it to `config.json` and update its contents
 
-    Change the values to fit your system.
+    Change the values to fit your system. You can find details on this [here](https://github.com/AAEmu/AAEmu/wiki/Working-with-the-Config.json-files-and-server-listings#login-server-configjson)
 
     The file contents show look similar to the below. **Change the user and password info to what you setup in your MySQL installation.**
 
