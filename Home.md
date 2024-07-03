@@ -7,9 +7,10 @@ __Open source server software for ArcheAge written in .Net Core__
 - [Understanding AAEmu Components](https://github.com/atel0/AAEmu/wiki/Components)
 - Installation & Setup
   - [Manual Installation Guide](https://github.com/AAEmu/AAEmu/wiki/Installation-&-Setup)
+  - [[Docker Installation Guide]]
+- Other Installation & Setup Guides
   - [Alternative Guide](https://docs.google.com/document/d/1XfZR6zb9-n2oldu1NB9e5_9eLEwam8r2wAt3vKA5Vpo/edit)
   - [Alternative Guide (Russian/на русском языке)](https://docs.google.com/document/d/1McjH199emo5_sErC3MMzWvdkAFxP-X4hDj81If3jjE0/edit?usp=sharing)
-  - [[Docker Installation Guide]]
 - Downloads
   - [Client](https://github.com/atel0/AAEmu/wiki/Client)
   - [Server](https://github.com/atel0/AAEmu/wiki/Server)
