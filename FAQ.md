@@ -63,3 +63,7 @@
 - Q: Do you have a already pre-compiled version of the dev branch as of 10/12/2019?
 - A: This includes batch scripts to start the files as well, but you still need to follow the wiki in regards to setup (except the latest SQL file is included in your server source already so do not replace the server side one). This just gives you access to the latest source code for version 1.2 without needing visual studio (although the source code is included). https://mega.nz/#!Kw1G0K5L!hX4wZA420OkWwUzNZQuxwMQCpTki-i4RLL7SFSvf2fg
 ***
+- Q: I want to open my servers for everybody, what ports do I need to open in to allow them in, and do I need to change some other settings?
+- A: By default you will need to open and/or forward the following ports: **1237** (Login/Authentication Server), **1239** (Game Server), **1250** (Stream Server) and optionally you can also allow *1280* for the WebAPI if it's configured.
+You will also need to change the `host` in the `aaemu`.`game_servers` to point to your externally available IP
+***
