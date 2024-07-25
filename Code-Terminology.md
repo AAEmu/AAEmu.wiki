@@ -1,5 +1,7 @@
 Below are some of the used terminology and abbreviations used in the code.
 
+## Game Objects
+
 ### Doodad
 Any object that is spawnable, but doesn't have a health bar. Examples are crops, trees, doors
 
@@ -45,3 +47,22 @@ GameObject - The most basic entity that exists in a world that has a location, n
           |
           +--> DoodadCoffer - Specialize furniture for handling Coffers in housing
 ```
+
+## Game Terms
+### Ability
+These are the main class combat skill trees
+
+### ActAbility
+These are your vocational skills
+
+### Appellations
+Also know as ``Titles`` that you can earn
+
+### BmPoints
+Also known as ``Loyalty Tokens`` in most version of the game
+
+### Dominion
+Internally this is the name for (castle) sieges, not the Guild vs Guild fights.
+
+### Expedition
+This is the game's internal name for what most people call a `Guild`
