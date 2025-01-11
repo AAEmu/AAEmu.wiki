@@ -64,7 +64,7 @@ This guide will help you get started with the AAEmu project both as an experienc
    
    ![image](https://github.com/AAEmu/AAEmu/assets/19890735/d9a79210-e391-4e20-8514-910a5107597f)
 
-1. Drag **aaemu_login.sql** file into your MySQL workbench
+1. Drag **aaemu_login.sql** file into your MySQL workbench to the center where the query window is by default.
 
    ![image](https://github.com/AAEmu/AAEmu/assets/19890735/0612393b-fa52-433f-80af-635b1fadbba1)
 
