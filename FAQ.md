@@ -66,3 +66,10 @@
 - A: By default you will need to open and/or forward the following ports: **1237** (Login/Authentication Server), **1239** (Game Server), **1250** (Stream Server) and optionally you can also allow *1280* for the WebAPI if it's configured.
 You will also need to change the `host` in the `aaemu`.`game_servers` to point to your externally available IP
 ***
+- Q: Is there anywhere I can see the server system requirements? I need to know if my server can handle this for me and a few friends.
+- A: On computer with the specs:
+CPU: 12th Gen Intel(R) Core(TM) i5-12400 2.50 GHz,
+RAM: 32Gb + 32Gb virtual memory,
+OS: 64-bit operating system, processor X64,
+you can start a server, start and connect six ArcheAge clients to the server.
+***
