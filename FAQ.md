@@ -67,6 +67,7 @@
 You will also need to change the `host` in the `aaemu`.`game_servers` to point to your externally available IP
 ***
 - Q: Is there anywhere I can see the server system requirements? I need to know if my server can handle this for me and a few friends.
+- A: FYI, for about 100 to 500 clients, any half decent VPS with 4 VCPUs and 16gb of ram is enough
 - A: On computer with the specs:
 CPU: 12th Gen Intel(R) Core(TM) i5-12400 2.50 GHz,
 RAM: 32Gb + 32Gb virtual memory,
