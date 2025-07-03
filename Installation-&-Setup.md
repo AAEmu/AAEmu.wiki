@@ -227,9 +227,9 @@ Start the servers in the following order:
 
 1. Go to the location where you downloaded from the repository and enter into the `Scripts` folder
 
-1. Run the `StartLoginServer.bat`
+1. Run the `BuildLoginServer.bat`
 
-1. Run the `StartGameServer.bat`
+1. Run the `BuildGameServer.bat`
 
 1. After a few moments you should see similar outputs in the command prompt windows:
 
