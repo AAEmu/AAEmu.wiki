@@ -1,0 +1,11 @@
+Below is a list of most common errors people have and how to usually solve them.
+
+| Issue | How to solve |
+|-----------|-------------|
+| Table `xxxx` does not exists when starting the game server | Make sure you are using the server version of the `compact.sqlite3`files |
+| Game starts but keeps playing intro movie | Make sure your login server is running and that you are connecting to the correct IP in the game launcher |
+| Crash after selecting server | Most likely the configured IP in your MySQL `aaemu_login.game_servers` table is wrong, make sure it's the correct one that the game client can reach. |
+| Crash after selecting server, but IP *is* correct | It's possible that the login server didn't resolve the IP correctly. If this happens (mostly on Linux), then change `"SkipHostResolve"` to `true,` so that it will pass on the defined IP without trying to adjust it. |
+| Game crashes after selecting character | This often happens if you have multiple versions on ArcheAge that you play. In most cases this is a issue with shader cache. Delete the shader cache and try again. |
+
+If this mini guide didn't help you, you can try to check the [[FAQ]] or ask somebody on our [Discord server](https://discord.com/invite/vn8E8E6).
