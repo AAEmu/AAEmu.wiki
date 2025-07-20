@@ -8,4 +8,4 @@ Below is a list of most common errors people have and how to usually solve them.
 | Crash after selecting server, but IP *is* correct | It's possible that the login server didn't resolve the IP correctly. If this happens (mostly on Linux), then change `"SkipHostResolve"` to `true,` so that it will pass on the defined IP without trying to adjust it. |
 | Game crashes after selecting character | This often happens if you have multiple versions on ArcheAge that you play. In most cases this is a issue with shader cache. Delete the shader cache and try again. |
 
-If this mini guide didn't help you, you can try to check the [[FAQ]] or ask somebody on our [Discord server](https://discord.com/invite/vn8E8E6).
+If this mini guide didn't help you, you can try to check the [[FAQ]] or ask somebody on our [Discord server](https://discord.gg/tVEVtbA).
