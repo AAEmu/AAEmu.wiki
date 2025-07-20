@@ -1,4 +1,6 @@
-If you are having issue with starting the game server or making the game client connect, you can first check the [[Mini troubleshoot guide]]
+If you are having issue with starting the game server or making the game client connect, you can first check the [[Mini troubleshoot guide]].
+For general questions, you can check below.
+
 
 - Q: What is AAEmu?
 - A: It's an open source server side emulator code to communicate with the ArcheAge 1.2 Client. Other versions will be worked on once this one is mostly complete.
