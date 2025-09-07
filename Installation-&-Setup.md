@@ -190,6 +190,7 @@ This guide will help you get started with the AAEmu project both as an experienc
     {
         "SecretKey": "test",
         "AutoAccount": true,
+        "SkipHostResolve": false,
         "InternalNetwork": {
             "Host": "127.0.0.1",
             "Port": 1234
