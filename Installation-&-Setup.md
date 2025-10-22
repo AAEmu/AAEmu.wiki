@@ -105,6 +105,9 @@ This guide will help you get started with the AAEmu project both as an experienc
     ```powershell
     dotnet build
     ```
+    or 
+
+    Run the `Scripts\BuildLoginServer.bat` and `Scripts\BuildGameServer.bat`
 
     Result should be like below:
     
@@ -228,9 +231,9 @@ Start the servers in the following order:
 
 1. Go to the location where you downloaded from the repository and enter into the `Scripts` folder
 
-1. Run the `BuildLoginServer.bat`
+1. Run the `start AAEmu.Login.bat`
 
-1. Run the `BuildGameServer.bat`
+1. Run the `start AAEmu.Game.bat`
 
 1. After a few moments you should see similar outputs in the command prompt windows:
 
