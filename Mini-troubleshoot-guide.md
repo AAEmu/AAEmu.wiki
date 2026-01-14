@@ -7,5 +7,6 @@ Below is a list of most common errors people have and how to usually solve them.
 | Crash after selecting server | Most likely the configured IP in your MySQL `aaemu_login.game_servers` table is wrong, make sure it's the correct one that the game client can reach. |
 | Crash after selecting server, but IP *is* correct | It's possible that the login server didn't resolve the IP correctly. If this happens (mostly on Linux), then change `"SkipHostResolve"` to `true,` so that it will pass on the defined IP without trying to adjust it. |
 | Game crashes after selecting character | This often happens if you have multiple versions on ArcheAge that you play. In most cases this is a issue with shader cache. Delete the shader cache and try again. |
+| `[ERROR] xxx - No file descriptors available` when starting the server | This happens if your OS does not allow enough file handles to exist at the same time. Check your OS manual on how to increase this value. While booting, the server can have several thousands of file handles open at the same time. |
 
 If this mini guide didn't help you, you can try to check the [[FAQ]] or ask somebody on our [Discord server](https://discord.gg/tVEVtbA).
