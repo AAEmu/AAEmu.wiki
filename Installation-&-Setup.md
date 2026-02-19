@@ -30,7 +30,9 @@ This guide will help you get started with the AAEmu project both as an experienc
 
 1. Download - Archeage Reference Sqlite Database
 
-    Download the server `compact.sqlite3` from [Google Drive](https://drive.google.com/file/d/18Nm_Q7OgWOfdw_8Xl4TBXa1Z51uGHEIh/view) or [MEGA](https://mega.nz/file/ujhFAaIS#disveSrjdUVjY9mZ3Q2xJ2b7I4te2gwbKnzMYD8HLZ4) and copy this file to the `AAEmu.Game/Data` folder in the location where you downloaded from the repository (previous step). Update >>> [MEGA](https://mega.nz/file/6vxlAZiJ#Xb8VWnG4rFRRklxw6LZaYBPdZvC6j73xLPKIPAK80S8) <<<
+    Download the server `compact.sqlite3` from [MEGA](https://mega.nz/file/6vxlAZiJ#Xb8VWnG4rFRRklxw6LZaYBPdZvC6j73xLPKIPAK80S8) and copy this file to the `AAEmu.Game/Data` folder in the location where you downloaded from the repository (previous step). 
+
+    Alternatively you can also download the "old" version instead from [Google Drive](https://drive.google.com/file/d/18Nm_Q7OgWOfdw_8Xl4TBXa1Z51uGHEIh/view) or [MEGA](https://mega.nz/file/ujhFAaIS#disveSrjdUVjY9mZ3Q2xJ2b7I4te2gwbKnzMYD8HLZ4), but you will need to manually apply the patches from the `AAEmu.Game/SQL/patches/compact` folder yourself before they can be used with the current version of the game server.
 
 1. Download and Extract - Archeage Client
 
