@@ -33,6 +33,7 @@ Last verified against: `develop` on February 28, 2026
 
 - [Components](Components)
 - [Code Terminology](Code-Terminology)
+- [Developer Notes](Developer-Notes)
 - [Classes](Classes)
 - [Client](Client)
 - [Server](Server)
