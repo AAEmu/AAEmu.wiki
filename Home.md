@@ -1,19 +1,58 @@
 # ![AAEmu](https://i.imgur.com/NFDY376.png)
 
-__Open source server software for ArcheAge written in .Net Core__
+Open source server software for ArcheAge written in `.NET`.
 
-## Welcome to the AAEmu wiki!
+## Start Here
 
-- [Understanding AAEmu Components](https://github.com/atel0/AAEmu/wiki/Components)
-- Installation & Setup
-  - [Manual Installation Guide](https://github.com/AAEmu/AAEmu/wiki/Installation-&-Setup)
-  - [[Docker Installation Guide]]
-  - [[Mini troubleshoot guide]]
-- Other Installation & Setup Guides
-  - [Alternative Guide](https://docs.google.com/document/d/1XfZR6zb9-n2oldu1NB9e5_9eLEwam8r2wAt3vKA5Vpo/edit)
-  - [Alternative Guide (Russian/на русском языке)](https://docs.google.com/document/d/1O_v6dTyvv99tBgjvoGXUReKUj5azmzn7mdAD4FsUfKM/edit?usp=sharing)
-- Downloads
-  - [Client](https://github.com/atel0/AAEmu/wiki/Client)
-  - [Server](https://github.com/atel0/AAEmu/wiki/Server)
-- [FAQ](https://github.com/atel0/AAEmu/wiki/FAQ)
-- [[Code Terminology]]
+Audience: Contributors and private server hosts\
+Last verified against: `develop` on February 28, 2026
+
+- Preferred local development: [Aspire Development Guide](Aspire-Development-Guide)
+- Manual setup fallback: [Installation & Setup](Installation-&-Setup)
+- Docker setup alternative: [Docker Installation Guide](Docker-Installation-Guide)
+- Troubleshooting first stop: [Mini troubleshoot guide](Mini-troubleshoot-guide)
+
+## Documentation Map
+
+### Getting Started
+
+- [Aspire Development Guide](Aspire-Development-Guide)
+- [Installation & Setup](Installation-&-Setup)
+- [Docker Installation Guide](Docker-Installation-Guide)
+
+### Configuration
+
+- [Working with the Config.json files and server listings](Working-with-the-Config.json-files-and-server-listings)
+
+### Operations and Troubleshooting
+
+- [Mini troubleshoot guide](Mini-troubleshoot-guide)
+- [FAQ](FAQ)
+
+### Project Reference
+
+- [Components](Components)
+- [Code Terminology](Code-Terminology)
+- [Classes](Classes)
+- [Client](Client)
+- [Server](Server)
+
+### Legacy Community Guides
+
+- [Alternative Guide](https://docs.google.com/document/d/1XfZR6zb9-n2oldu1NB9e5_9eLEwam8r2wAt3vKA5Vpo/edit)
+- [Alternative Guide (Russian/на русском языке)](https://docs.google.com/document/d/1O_v6dTyvv99tBgjvoGXUReKUj5azmzn7mdAD4FsUfKM/edit?usp=sharing)
+
+## Recent Platform Changes
+
+- `.NET Aspire` AppHost is available and is now the preferred contributor workflow.
+- Login server public network uses ASP.NET Core Kestrel.
+- Login server game server listings are configured via `GameServers`
+  configuration (not MySQL `game_servers`).
+- `Config.Local.json` is loaded last and overrides all other game server
+  configuration files.
+
+## Related
+
+- [Aspire Development Guide](Aspire-Development-Guide)
+- [Installation & Setup](Installation-&-Setup)
+- [FAQ](FAQ)
