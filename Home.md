@@ -43,6 +43,10 @@ Last verified against: `develop` on February 28, 2026
 - [Alternative Guide](https://docs.google.com/document/d/1XfZR6zb9-n2oldu1NB9e5_9eLEwam8r2wAt3vKA5Vpo/edit)
 - [Alternative Guide (Russian/на русском языке)](https://docs.google.com/document/d/1O_v6dTyvv99tBgjvoGXUReKUj5azmzn7mdAD4FsUfKM/edit?usp=sharing)
 
+### Contributing Docs
+
+- [Documentation Maintenance](Documentation-Maintenance)
+
 ## Recent Platform Changes
 
 - `.NET Aspire` AppHost is available and is now the preferred contributor workflow.
