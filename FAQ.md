@@ -18,6 +18,17 @@ AAEmu is an open source server emulator for ArcheAge 1.2.
 Join the community on [Discord](https://discord.gg/tVEVtbA) and contribute code,
 testing, or issue reports.
 
+### Where should I ask support questions
+
+Use both official support channels as needed:
+
+- Real-time troubleshooting:
+  [Discord](https://discord.gg/tVEVtbA)
+- Searchable long-form support:
+  [GitHub Discussions](https://github.com/AAEmu/AAEmu/discussions)
+
+See [Getting Help](Getting-Help) and [Help Us Help You](Help-Us-Help-You).
+
 ## Setup and local development
 
 ### Preferred way to run locally
@@ -93,3 +104,4 @@ Use [Mini troubleshoot guide](Mini-troubleshoot-guide).
 - [Home](Home)
 - [Installation & Setup](Installation-&-Setup)
 - [Working with the Config.json files and server listings](Working-with-the-Config.json-files-and-server-listings)
+- [Getting Help](Getting-Help)

@@ -11,6 +11,7 @@ Last verified against: `develop` on February 28, 2026
 - Manual setup fallback: [Installation & Setup](Installation-&-Setup)
 - Docker setup alternative: [Docker Installation Guide](Docker-Installation-Guide)
 - Troubleshooting first stop: [Mini troubleshoot guide](Mini-troubleshoot-guide)
+- Need help: [Getting Help](Getting-Help)
 
 ## Documentation Map
 
@@ -28,6 +29,13 @@ Last verified against: `develop` on February 28, 2026
 
 - [Mini troubleshoot guide](Mini-troubleshoot-guide)
 - [FAQ](FAQ)
+
+### Help and Support
+
+- [Getting Help](Getting-Help)
+- [Asking for Help on Discord](Asking-for-Help-on-Discord)
+- [Asking for Help on GitHub Discussions](Asking-for-Help-on-GitHub-Discussions)
+- [Help Us Help You](Help-Us-Help-You)
 
 ### Project Reference
 
