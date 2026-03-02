@@ -1,8 +1,23 @@
-While we do occasionally build a server you can directly download, it is highly recommended that you compile your own from the latest `develop` branch.
+# Server Downloads
 
-Check the "_Getting Started_" started section on the main page of this wiki.
+*   Audience: Contributors, players, and testers
+*   Last verified against: `develop` on February 28, 2026
+*   Prerequisites: A configured local environment if building from source
 
-If this isn't really a option for you, you can always download a compiled server from the releases page, but you will still need to setup your MySQL and configuration files like you would otherwise.
+While there are occasional prebuilt downloads, it is strongly recommended to
+compile your own server from the latest `develop` branch.
+
+See the getting started section on [Home](Home).
+
+If that is not an option, you can use precompiled releases, but you still need
+MySQL setup and configuration files.
 
 ## ArcheAge 1.2
-- [Release](https://github.com/AAEmu/AAEmu/releases)
+
+*   [Release](https://github.com/AAEmu/AAEmu/releases)
+
+## Related
+
+*   [Home](Home)
+*   [Installation & Setup](Installation-&-Setup)
+*   [Aspire Development Guide](Aspire-Development-Guide)

@@ -1,58 +1,78 @@
-# Introduction
-We made this little docker installation script in powershell or bash - depending on your operating system to in fact simplify two things:
-- Development Testing.
-- New people to this project who wants a server to run quicker and with less headache even if it's easy if you know your basics.
+# Docker Installation Guide
+
+*   Audience: Operators and contributors
+*   Last verified against: `develop` on February 28, 2026
+*   Prerequisites: Docker runtime, Git, required AAEmu data files
+
+## When to use this guide
+
+Use this guide when you want containerized AAEmu without Aspire orchestration.
+
+If you want the preferred contributor startup flow, use
+[Aspire Development Guide](Aspire-Development-Guide).
 
 ## Prerequisites
-Get the **compact.sqlite3** server database from [MEGA](https://mega.nz/file/6vxlAZiJ#Xb8VWnG4rFRRklxw6LZaYBPdZvC6j73xLPKIPAK80S8) and the **game_pak** of the ArcheAge client version you are using. And put them where the script tell you too.
-Alternatively you can also download the "old" version instead from [Google Drive](https://drive.google.com/file/d/18Nm_Q7OgWOfdw_8Xl4TBXa1Z51uGHEIh/view) or [MEGA](https://mega.nz/file/ujhFAaIS#disveSrjdUVjY9mZ3Q2xJ2b7I4te2gwbKnzMYD8HLZ4), but you will need to manually apply the patches from the `AAEmu.Game/SQL/patches/compact` folder yourself before you add it to where the script asks you.
 
-**Windows**:
-- Git : https://git-scm.com/downloads
-- Docker Desktop : https://www.docker.com/products/docker-desktop/
+1.  Install Git.
+2.  Install Docker Desktop (Windows) or Docker Engine + Compose (Linux).
+3.  Place required files where scripts expect them:
+    *   `compact.sqlite3`
+    *   ArcheAge `game_pak`
 
-**Linux**:
-- Git
-- Docker
-- Docker Compose **and not docker-compose for the script!**
+## Initial install
 
-## How to use it? First Installation
-- Step 1 : Clone the project.
-- Step 2 : Go to the project and the Scripts folder.
-- Step 3 : Run, depending on your platform : 
-  - **Windows**: `docker-install-local.ps1`
-  - **Linux**: `docker-install-local.sh`
-- Step 4 : Follow the step and enjoy!
+1.  Clone `https://github.com/AAEmu/AAEmu`.
+2.  Change directory to `Scripts`.
+3.  Run:
+    *   Windows: `docker-install-local.ps1`
+    *   Linux: `docker-install-local.sh`
 
-## How to use it? Update
-- Step 1 : Go to the project and the Scripts folder.
-- Step 2 : Run, depending on your platform: 
-  - Windows `docker-update-local.ps1`
-  - Linux `docker-update-local.sh`
+## Update an existing install
 
-## How to use it? Launch
-If you are primary a new person or not developing the project, use the Alpha method because otherwise you'll have to keep your CLI open.
+1.  Change directory to `Scripts`.
+2.  Run:
+    *   Windows: `docker-update-local.ps1`
+    *   Linux: `docker-update-local.sh`
 
-- On **Windows**: Go to the project, _Shift + Right Click around > Open Powershell Window here_ (or something similar) and type, depending of what you want:
-  - **Alpha**: `docker compose up -d` and check the status in your Docker Desktop, GUI or CLI of choice.
-  - **Dev**: `docker compose watch` or `docker compose up --watch` for more information without GUI, it will allow hot-reloading the container if any changes are made to AAEmu.Login or AAEmu.Game.
-- On Linux: Go to the project using cd or the file explorer and open a shell here.
-  - **Alpha**: `docker compose up -d` and check the status in your GUI or CLI of choice.
-  - **Dev**: `docker compose watch` or `docker compose up --watch` for more information without GUI, it will allow hot-reloading the container if any changes are made to AAEmu.Login or AAEmu.Game.
+## Launch
 
-Now just login using AAEmu.Launcher on the 127.0.0.1 with the account of your choice. It will be created automatically.
+From project root:
 
-## I got problems wtf!
-- If you can't even start the installation script because of permission settings, then first use the following Powershell command `Set-ExecutionPolicy -ExecutionPolicy Unrestricted -Scope CurrentUser` to allow execution for you.
-- Did you put the compact.sqlite3 database and the game_pak at the right location as requested by the script?
-- Is docker really running?
-- Did you launch the command `docker compose up -d` - or the other one - in the good shell? For **Windows use Powershell** and for **Linux use Bash**.
-- Check the issues, check around you or even ask questions.
+*   Detached mode: `docker compose up -d`
+*   Dev/watch mode: `docker compose watch`
 
-### Bonus
-If you want to improve the scripts, feel free!
-- CLI : Command Line Interface.
-- GUI : Graphical User Interface.
-- Docker : A beautiful tool that allow you to "containerize" almost everything.
-- Docker Compose : A second beautiful tool that allow you to script your containers and such.
-- Git : A versioning tool we work with.
+## Important configuration notes
+
+### Login container runtime
+
+Login server public networking is ASP.NET Core Kestrel-based.
+The login container must use an ASP.NET runtime image.
+
+### Server listing source
+
+Server listings are configuration-driven (`GameServers`) and can be injected
+through environment variables in compose, for example:
+
+```text
+GameServers__0__ID=1
+GameServers__0__Name=AAEmu.Game
+GameServers__0__Host=127.0.0.1
+GameServers__0__Port=1239
+```
+
+Do not depend on MySQL `aaemu_login.game_servers` inserts.
+
+## Troubleshooting
+
+*   Docker API or daemon not available: start Docker before running commands.
+*   Installation script fails on Windows policy: adjust execution policy for your
+    user if needed.
+*   Services start but client cannot connect: verify `GameServers` host/port and
+    exposed compose ports.
+
+## Related
+
+*   [Home](Home)
+*   [Aspire Development Guide](Aspire-Development-Guide)
+*   [Installation & Setup](Installation-&-Setup)
+*   [Mini troubleshoot guide](Mini-troubleshoot-guide)

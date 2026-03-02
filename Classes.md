@@ -1,55 +1,103 @@
-This page lists the state of classes. It lists how every active and passive currently works.
+# Classes Status
 
-# Archery
+*   Audience: Contributors, players, and testers
+*   Last verified against: `develop` on February 28, 2026
+*   Prerequisites: None
+
+This page lists the state of classes and how active and passive skills currently
+behave.
+
+## Archery
+
 TODO
 
-# Auramancy
+## Auramancy
+
 TODO
 
-# Battlerage
+## Battlerage
+
 TODO
 
-# Defense
+## Defense
+
 TODO
 
-# Occultism
+## Occultism
+
 TODO
 
-# Shadowplay
+## Shadowplay
+
 TODO
 
-# Songcraft
+## Songcraft
+
 TODO
 
-# Sorcery
-## Active skills
-### Fireball
+## Sorcery
+
+### Active skills
+
+#### Fireball
+
 Projectile is not spawned.
-### Freezing Arrow
+
+#### Freezing Arrow
+
 Projectile is not spawned.
-### Insulating Lens
+
+#### Insulating Lens
+
 Buff is not applied.
-### Arc Lightning
+
+#### Arc Lightning
+
 Nothing happens.
-### Freezing Earth
-Spell is cast. It doesn't do anything. (No debuff, no damage)
-### Searing Rain
+
+#### Freezing Earth
+
+Spell is cast. It does not do anything (no debuff, no damage).
+
+#### Searing Rain
+
 Channels, animation loop. No projectiles.
-### Frigid Tracks
+
+#### Frigid Tracks
+
 No buff applied.
-### Magic Circle
+
+#### Magic Circle
+
 Nothing happens.
-### Chain Lightning
+
+#### Chain Lightning
+
 Does damage, but bounces weirdly. Shows a cast bar every few seconds.
-### Flame Barrier
+
+#### Flame Barrier
+
 Nothing happens. Cast bar is glitched after casting.
-### Meteor
-Projectiles appears. Damage is dealt on the caster instead of where they targetted. Same for debuffs.
-## Passive skills
+
+#### Meteor
+
+Projectiles appear. Damage is dealt on the caster instead of at the target.
+Same issue applies to debuffs.
+
+### Passive skills
+
 Need testing.
 
-# Vitalism
+## Vitalism
+
 TODO
 
-# Witchcraft
+## Witchcraft
+
 TODO
+
+## Related
+
+*   [Home](Home)
+*   [Code Terminology](Code-Terminology)
+*   [Developer Notes](Developer-Notes)

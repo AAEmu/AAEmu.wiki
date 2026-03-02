@@ -1,13 +1,53 @@
-Below is a list of most common errors people have and how to usually solve them.
+# Mini Troubleshoot Guide
 
-| Issue | How to solve |
-|-----------|-------------|
-| Table `xxxx` does not exists when starting the game server | Make sure you are using the server version of the `compact.sqlite3`files |
-| Game starts but keeps playing intro movie | Make sure your login server is running and that you are connecting to the correct IP in the game launcher |
-| Crash after selecting server | Most likely the configured IP in your MySQL `aaemu_login.game_servers` table is wrong, make sure it's the correct one that the game client can reach. |
-| Crash after selecting server, but IP *is* correct | It's possible that the login server didn't resolve the IP correctly. If this happens (mostly on Linux), then change `"SkipHostResolve"` to `true,` so that it will pass on the defined IP without trying to adjust it. |
-| Game crashes after selecting character | This often happens if you have multiple versions on ArcheAge that you play. In most cases this is a issue with shader cache. Delete the shader cache and try again. |
-| `[ERROR] xxx - No file descriptors available` when starting the server | This happens if your OS does not allow enough file handles to exist at the same time. Check your OS manual on how to increase this value. While booting, the server can have several thousands of file handles open at the same time. |
-| `DataAnnotation validation failed for 'AppConfiguration' members: 'GameServers'` error when starting the login server | One of the recent updates changed how game servers are defined for the login server. They are no longer stored in the MySQL, but rather inside the `Config.local.json` file (or other means). Check the new installation instruction on how to make this change |
+*   Audience: Contributors, players, and testers
+*   Last verified against: `develop` on February 28, 2026
+*   Prerequisites: None
 
-If this mini guide didn't help you, you can try to check the [[FAQ]] or ask somebody on our [Discord server](https://discord.gg/tVEVtbA).
+Use this page for common startup and connection problems.
+
+## Common issues
+
+### Missing tables or SQL errors on startup
+
+Confirm you imported `SQL/aaemu_login.sql` and `SQL/aaemu_game.sql` (manual
+path), or let Aspire initialize DB (Aspire path).
+
+### `DataAnnotation validation failed ... GameServers`
+
+Login configuration is missing `GameServers`.
+Add it in `AAEmu.Login/Config.Local.json` or environment variables.
+
+### Server list is empty in client
+
+Verify `GameServers__0__Host` and `GameServers__0__Port` are reachable by the
+client.
+
+### Crash after selecting server
+
+Usually this means wrong game host or port in login `GameServers` config.
+
+### Aspire does not start services
+
+Ensure Docker or Podman is installed and running, then relaunch
+`AAEmu.Aspire.AppHost`.
+
+### Game cannot load world assets
+
+Verify `compact.sqlite3` is in `AAEmu.Game/Data` and `game_pak` path is
+correct.
+
+### Linux file descriptor errors
+
+Increase OS file descriptor limits for the server process.
+
+## Important change
+
+Do not rely on MySQL `aaemu_login.game_servers` as a source of server listings.
+Login server listings are configuration-driven now.
+
+## Related
+
+*   [FAQ](FAQ)
+*   [Installation & Setup](Installation-&-Setup)
+*   [Working with the Config.json files and server listings](Working-with-the-Config.json-files-and-server-listings)
